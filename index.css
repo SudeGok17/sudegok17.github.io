@@ -36,6 +36,7 @@ body {
     justify-content: space-between;
     align-items: center;
     height: 70px;
+    gap: 20px;
 }
 
 .logo {
@@ -52,6 +53,18 @@ body {
     width: auto;
     margin-right: 10px;
     filter: brightness(0) invert(1);
+}
+
+.balikesir-logo-container {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.balikesir-logo {
+    height: 50px;
+    width: auto;
+    filter: none;
 }
 
 .nav-menu {
@@ -244,6 +257,11 @@ footer {
         flex-direction: column;
         height: auto;
         padding: 15px 20px;
+        gap: 15px;
+    }
+    
+    .balikesir-logo {
+        height: 40px;
     }
     
     .nav-menu {
@@ -277,6 +295,10 @@ footer {
     
     .logo-img {
         height: 30px;
+    }
+    
+    .balikesir-logo {
+        height: 35px;
     }
     
     .footer-section .logo-img {
