@@ -61,6 +61,17 @@ body {
     flex-shrink: 0;
 }
 
+.balikesir-logo-container a {
+    display: flex;
+    align-items: center;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.balikesir-logo-container a:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
 .balikesir-logo {
     height: 50px;
     width: auto;
@@ -220,6 +231,16 @@ footer {
     margin-bottom: 20px;
 }
 
+.footer-section .logo a {
+    display: inline-block;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.footer-section .logo a:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
 .footer-section h4 {
     margin-bottom: 20px;
     color: #dc143c;
@@ -254,54 +275,63 @@ footer {
 /* Responsive Design */
 @media (max-width: 768px) {
     .nav-container {
-        flex-direction: column;
-        height: auto;
-        padding: 15px 20px;
+        flex-direction: row;
+        height: 100px;
+        padding: 0 10px 0 5px;
         gap: 15px;
+        justify-content: space-between;
     }
     
-    .balikesir-logo {
-        height: 40px;
+    .balikesir-logo-container {
+        order: 1;
+        margin-left: -10px;
     }
     
     .nav-menu {
-        margin-top: 15px;
+        order: 2;
+        margin-top: 0;
         gap: 20px;
+    }
+
+    .nav-menu a {
+        font-size: 0.95rem;
+    }
+    
+    .balikesir-logo {
+        height: 60px;
     }
     
     .cases-grid {
         grid-template-columns: 1fr;
     }
-    
-    .footer-content {
-        grid-template-columns: 1fr;
-        text-align: center;
-    }
-}
 
-@media (max-width: 480px) {
     .cases h2 {
         font-size: 2rem;
     }
-    
+
     .case-card {
         padding: 20px;
     }
-    
-    .nav-menu {
-        flex-direction: column;
-        gap: 10px;
-    }
-    
-    .logo-img {
-        height: 30px;
-    }
-    
-    .balikesir-logo {
-        height: 35px;
-    }
-    
+
     .footer-section .logo-img {
-        height: 150px;
+        height: 130px;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: left;
+    }
+    
+    .footer-section .logo {
+        display: flex;
+        justify-content: center;
+    }
+
+    .contact-info p {
+        font-size: 0.83rem;
+    }
+
+    .footer-bottom {
+        font-size: 0.8rem;
     }
 }
