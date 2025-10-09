@@ -31,9 +31,9 @@ body {
 .nav-container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 18px 0 3px;
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     height: 70px;
     gap: 30px;
@@ -73,7 +73,7 @@ body {
 }
 
 .balikesir-logo {
-    height: 50px;
+    height: 60px;
     width: auto;
     filter: none;
 }
@@ -96,7 +96,7 @@ body {
 }
 
 .balikesir-veterinerlik-logo {
-    height: 50px;
+    height: 60px;
     width: auto;
     filter: none;
 }
@@ -293,6 +293,23 @@ footer {
     padding-top: 20px;
     border-top: 1px solid rgba(255,255,255,0.1);
     color: rgba(255,255,255,0.7);
+}
+
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .balikesir-logo {
+        height: 70px;
+    }
+    
+    .balikesir-veterinerlik-logo {
+        height: 70px;
+    }
+    
+    .nav-container {
+        height: 80px;
+        justify-content: space-between;
+        padding: 0 18px 0 3px;
+    }
 }
 
 /* Responsive Design */
