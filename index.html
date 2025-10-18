@@ -36,7 +36,7 @@
                             <h3>Olgu 1</h3>
                         </div>
                         <audio controls class="audio-player">
-                            <source src="vaka1.mp3" type="audio/mpeg">
+                            <source src="Olgu 1.mp3" type="audio/mpeg">
                             Tarayıcınız ses dosyasını desteklemiyor.
                         </audio>
                     </div>
@@ -47,7 +47,7 @@
                             <h3>Olgu 2</h3>
                         </div>
                         <audio controls class="audio-player">
-                            <source src="vaka2.mp3" type="audio/mpeg">
+                            <source src="Olgu 2.mp3" type="audio/mpeg">
                             Tarayıcınız ses dosyasını desteklemiyor.
                         </audio>
                     </div>
@@ -58,7 +58,7 @@
                             <h3>Olgu 3</h3>
                         </div>
                         <audio controls class="audio-player">
-                            <source src="vaka3.mp3" type="audio/mpeg">
+                            <source src="Olgu 3.mp3" type="audio/mpeg">
                             Tarayıcınız ses dosyasını desteklemiyor.
                         </audio>
                     </div>
@@ -69,7 +69,7 @@
                             <h3>Olgu 4</h3>
                         </div>
                         <audio controls class="audio-player">
-                            <source src="vaka4.mp3" type="audio/mpeg">
+                            <source src="Olgu 4.mp3" type="audio/mpeg">
                             Tarayıcınız ses dosyasını desteklemiyor.
                         </audio>
                     </div>
@@ -80,7 +80,7 @@
                             <h3>Olgu 5</h3>
                         </div>
                         <audio controls class="audio-player">
-                            <source src="vaka5.mp3" type="audio/mpeg">
+                            <source src="Olgu 5.mp3" type="audio/mpeg">
                             Tarayıcınız ses dosyasını desteklemiyor.
                         </audio>
                     </div>
@@ -139,6 +139,23 @@
                 });
             });
         }
+
+        // Audio control - stop other audios when one starts playing
+        document.addEventListener('DOMContentLoaded', function() {
+            const audioElements = document.querySelectorAll('audio');
+            
+            audioElements.forEach(function(audio) {
+                audio.addEventListener('play', function() {
+                    // Stop all other audio elements
+                    audioElements.forEach(function(otherAudio) {
+                        if (otherAudio !== audio && !otherAudio.paused) {
+                            otherAudio.pause();
+                            otherAudio.currentTime = 0; // Reset to beginning
+                        }
+                    });
+                });
+            });
+        });
     </script>
 </body>
 </html>
