@@ -235,6 +235,26 @@ body {
     background-color: #f8fffe;
 }
 
+.ai-disclaimer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background: rgba(220, 20, 60, 0.1);
+    border-radius: 10px;
+    border-left: 4px solid #dc143c;
+}
+
+.ai-disclaimer p {
+    color: #666;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.ai-disclaimer i {
+    color: #dc143c;
+    margin-right: 8px;
+}
+
 /* Footer */
 footer {
     background: linear-gradient(135deg, #000814 0%, #001d3d 100%);
